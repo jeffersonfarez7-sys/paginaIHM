@@ -1,122 +1,114 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Page Web</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio — Desarrollo Web</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
-
-    <header class="header">
-        <div class="left-header">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" alt="Logo" class="logo-img">
-            <div class="logo">Desarrollo Web Online</div>
-        </div>
-
-        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
-
-        <nav class="nav">
-            <a href="#">Inicio</a>
-            <a href="#">Contenido</a>
-            <a href="#">Contacto</a>
-        </nav>
-    </header>
-
-
-    <div class="container">
-
-
-        <aside class="sidebar">
-            <h3>Desarrollo Web</h3>
-            <ul>
-                <li><a href="estudiantes.html">Listado de estudiantes</a></li>
-                <li><a href="#">Foro de la asignatura</a></li>
-                <li><a href="#">Calificaciones</a></li>
-            </ul>
-        </aside>
-
-
-        <main class="content">
-
-
-            <section class="topic">
-                <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4" alt="HTML5">
-                <div>
-                    <h2>Introducción a HTML5</h2>
-                    <p>
-                        HTML5 es el lenguaje base para la creación de páginas web. Permite estructurar
-                        el contenido utilizando etiquetas semánticas modernas.
-                    </p>
-                </div>
-            </section>
-
-            <br>
-
-            <section class="topic">
-                <img src="https://images.unsplash.com/photo-1505685296765-3a2736de412f" alt="CSS3">
-                <div>
-                    <h2>Estilos con CSS3</h2>
-                    <p>
-                        CSS permite diseñar páginas web modernas aplicando colores, tamaños,
-                        layouts y diseño responsive adaptable a múltiples dispositivos.
-                    </p>
-                </div>
-            </section>
-
-            <br>
-
-            <section class="topic">
-                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="Responsive">
-                <div>
-                    <h2>Diseño Responsive</h2>
-                    <p>
-                        El diseño adaptable permite que una web se visualice correctamente en
-                        móviles, tablets y computadoras usando media queries.
-                    </p>
-                </div>
-            </section>
-
-        </main>
-
-
-        <aside class="rightbar">
-            <h3>Novedades</h3>
-            <ul>
-                <li>Se publicó nuevo material de CSS</li>
-                <li>Nuevo mensaje en el foro</li>
-                <li>Se añadió práctica de HTML</li>
-            </ul>
-
-            <h3>Próximos eventos</h3>
-            <ul>
-                <li>10 mayo - Entrega práctica</li>
-                <li>12 mayo - Clase en vivo</li>
-            </ul>
-        </aside>
-
+  <header class="header">
+    <div class="left-header">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" alt="React logo" class="logo-img">
+      <span class="logo">DevWeb Academy</span>
     </div>
+    <nav class="nav">
+      <a href="index.html">Inicio</a>
+      <a href="pages/estudiantes.html">Estudiantes</a>
+      <a href="#">Contenido</a>
+      <a href="#">Contacto</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Abrir menu">
+      <span class="hamb-line"></span>
+      <span class="hamb-line"></span>
+      <span class="hamb-line"></span>
+    </button>
+  </header>
 
+  <div class="container">
 
-    <footer class="footer">
-        <p>
-            <a href="#">Jefferson Farez</a> |
-            <a href="#">Política de privacidad</a> |
-            <a href="#">© 2026 Desarrollo Web</a>
-        </p>
-    </footer>
+    <aside class="sidebar">
+      <h3>Navegacion</h3>
+      <ul>
+        <li><a href="pages/estudiantes.html">Listado de estudiantes</a></li>
+        <li><a href="#">Foro de la asignatura</a></li>
+        <li><a href="#">Calificaciones</a></li>
+      </ul>
+    </aside>
 
-    <script>
-        function toggleMenu() {
-            const sidebar = document.querySelector('.sidebar');
-            sidebar.classList.toggle('active');
-            document.body.classList.toggle('menu-open');
-        }
-    </script>
+    <main class="content">
+      <div class="page-title">
+        <h2>Introduccion al Desarrollo Web</h2>
+        <p>Aprende las bases de la creacion de sitios web modernos</p>
+      </div>
 
+      <section class="topic">
+        <img src="https://images.unsplash.com/photo-1621839673705-6617adf9e890?w=300&q=80" alt="Codigo HTML" loading="lazy">
+        <div>
+          <span class="topic-tag">Modulo 1</span>
+          <h2>Fundamentos de HTML5</h2>
+          <p>HTML5 es el lenguaje base para la creacion de paginas web. Permite estructurar el contenido utilizando etiquetas semanticas modernas que mejoran la accesibilidad y el posicionamiento en buscadores.</p>
+        </div>
+      </section>
+
+      <section class="topic">
+        <img src="https://images.unsplash.com/photo-1523437113738-bbd3cc89fb19?w=300&q=80" alt="Diseno con CSS" loading="lazy">
+        <div>
+          <span class="topic-tag">Modulo 2</span>
+          <h2>CSS3 Avanzado</h2>
+          <p>CSS permite disenar paginas web modernas aplicando colores, tipografia, layouts flexibles y diseno responsive adaptable a cualquier dispositivo, desde moviles hasta pantallas de escritorio.</p>
+        </div>
+      </section>
+
+      <section class="topic">
+        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=300&q=80" alt="Dispositivos responsive" loading="lazy">
+        <div>
+          <span class="topic-tag">Modulo 3</span>
+          <h2>Diseno Responsive & Mobile First</h2>
+          <p>El diseno adaptable es fundamental en el desarrollo web actual. Permite que una misma interfaz se visualice correctamente en moviles, tablets y computadoras usando media queries y unidades flexibles.</p>
+        </div>
+      </section>
+    </main>
+
+    <aside class="rightbar">
+      <h3>Novedades</h3>
+      <ul>
+        <li>Nuevo modulo de JavaScript</li>
+        <li>Foro academico habilitado</li>
+        <li>Practica de HTML disponible</li>
+      </ul>
+      <h3>Proximos eventos</h3>
+      <ul>
+        <li>15 may — Entrega practica</li>
+        <li>22 may — Clase en vivo</li>
+      </ul>
+    </aside>
+
+  </div>
+
+  <footer class="footer">
+    <p>
+      <a href="#">Sebastian Nugra</a> ·
+      <a href="#">All rights reserved</a> ·
+      <a href="#">2026 Sebas Nugra</a>
+    </p>
+  </footer>
+
+  <button class="scroll-top" aria-label="Volver arriba">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </button>
+  <div class="menu-overlay"></div>
+
+  <div class="modal">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <h3>Titulo</h3>
+      <p>Descripcion</p>
+      <button class="modal-close">Cerrar</button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
 </body>
-
 </html>
