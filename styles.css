@@ -1,0 +1,297 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* BODY */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f5f7fa;
+  color: #333;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1e3a8a;
+  color: white;
+  padding: 15px 30px;
+}
+
+/* LOGO */
+.left-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* NAV */
+.nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  padding: 6px 10px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  background: #3b82f6;
+}
+
+/* BOTÓN HAMBURGUESA */
+.menu-toggle {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+  color: white;
+}
+
+/* LAYOUT */
+.container {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 25% 50% 25%;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* SIDEBAR */
+.sidebar {
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.sidebar h3 {
+  margin-bottom: 10px;
+  color: #1e3a8a;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  margin-bottom: 10px;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: #333;
+  padding: 8px;
+  display: block;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  background: #e0e7ff;
+}
+
+/* CONTENIDO */
+.content {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* TOPICS */
+.topic {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.topic img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.topic h2 {
+  color: #1e3a8a;
+  margin-bottom: 5px;
+}
+
+/* VIDEOS */
+.videos {
+  margin-top: 10px;
+}
+
+.video {
+  margin-bottom: 10px;
+  padding: 10px;
+  background: #f1f5f9;
+  border-radius: 8px;
+}
+
+.video h4 {
+  color: #2563eb;
+  margin-bottom: 3px;
+}
+
+/* RIGHTBAR */
+.rightbar {
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.rightbar h3 {
+  color: #1e3a8a;
+  margin-bottom: 10px;
+}
+
+.rightbar ul {
+  list-style: none;
+  margin-bottom: 15px;
+}
+
+.rightbar li {
+  margin-bottom: 8px;
+}
+
+/* FOOTER */
+.footer {
+  background: #1e3a8a;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: auto;
+}
+
+.footer a {
+  color: #93c5fd;
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+/* ========================= */
+/*  TABLET */
+/* ========================= */
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .topic {
+    flex-direction: column;
+  }
+}
+
+/* ========================= */
+/*  MÓVIL */
+/* ========================= */
+@media (max-width: 600px) {
+
+  /* HEADER */
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  /* SIDEBAR */
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 70%;
+    height: 100%;
+    background: white;
+    padding: 20px;
+    transition: 0.3s;
+    z-index: 1000;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.2);
+  }
+
+  .sidebar.active {
+    left: 0;
+  }
+
+  /* RIGHTBAR */
+  .rightbar {
+    display: none;
+  }
+
+  /* OVERLAY */
+  body.menu-open::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: 900;
+  }
+}
+
+/* ========================= */
+/* TABLA (GLOBAL - NO SOLO MÓVIL) */
+/* ========================= */
+
+.table-container {
+  overflow-x: auto;
+}
+
+.students-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.students-table thead {
+  background: #1e3a8a;
+  color: white;
+}
+
+.students-table th,
+.students-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.students-table img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.students-table tbody tr:hover {
+  background: #f1f5f9;
+}
+
+.students-table td:last-child {
+  font-size: 18px;
+  text-align: center;
+}

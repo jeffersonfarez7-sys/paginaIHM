@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Page Web</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+
+    <header class="header">
+        <div class="left-header">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" alt="Logo" class="logo-img">
+            <div class="logo">Desarrollo Web Online</div>
+        </div>
+
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+        <nav class="nav">
+            <a href="#">Inicio</a>
+            <a href="#">Contenido</a>
+            <a href="#">Contacto</a>
+        </nav>
+    </header>
+
+
+    <div class="container">
+
+
+        <aside class="sidebar">
+            <h3>Desarrollo Web</h3>
+            <ul>
+                <li><a href="estudiantes.html">Listado de estudiantes</a></li>
+                <li><a href="#">Foro de la asignatura</a></li>
+                <li><a href="#">Calificaciones</a></li>
+            </ul>
+        </aside>
+
+
+        <main class="content">
+
+
+            <section class="topic">
+                <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4" alt="HTML5">
+                <div>
+                    <h2>Introducción a HTML5</h2>
+                    <p>
+                        HTML5 es el lenguaje base para la creación de páginas web. Permite estructurar
+                        el contenido utilizando etiquetas semánticas modernas.
+                    </p>
+                </div>
+            </section>
+
+            <br>
+
+            <section class="topic">
+                <img src="https://images.unsplash.com/photo-1505685296765-3a2736de412f" alt="CSS3">
+                <div>
+                    <h2>Estilos con CSS3</h2>
+                    <p>
+                        CSS permite diseñar páginas web modernas aplicando colores, tamaños,
+                        layouts y diseño responsive adaptable a múltiples dispositivos.
+                    </p>
+                </div>
+            </section>
+
+            <br>
+
+            <section class="topic">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="Responsive">
+                <div>
+                    <h2>Diseño Responsive</h2>
+                    <p>
+                        El diseño adaptable permite que una web se visualice correctamente en
+                        móviles, tablets y computadoras usando media queries.
+                    </p>
+                </div>
+            </section>
+
+        </main>
+
+
+        <aside class="rightbar">
+            <h3>Novedades</h3>
+            <ul>
+                <li>Se publicó nuevo material de CSS</li>
+                <li>Nuevo mensaje en el foro</li>
+                <li>Se añadió práctica de HTML</li>
+            </ul>
+
+            <h3>Próximos eventos</h3>
+            <ul>
+                <li>10 mayo - Entrega práctica</li>
+                <li>12 mayo - Clase en vivo</li>
+            </ul>
+        </aside>
+
+    </div>
+
+
+    <footer class="footer">
+        <p>
+            <a href="#">Jefferson Farez</a> |
+            <a href="#">Política de privacidad</a> |
+            <a href="#">© 2026 Desarrollo Web</a>
+        </p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const sidebar = document.querySelector('.sidebar');
+            sidebar.classList.toggle('active');
+            document.body.classList.toggle('menu-open');
+        }
+    </script>
+
+</body>
+
+</html>

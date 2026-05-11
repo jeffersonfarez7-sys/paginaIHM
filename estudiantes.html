@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudiantes - Desarrollo Web</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="left-header">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" class="logo-img">
+            <div class="logo">Campus Virtual</div>
+        </div>
+
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+        <nav class="nav">
+            <a href="index.html">Inicio</a>
+            <a href="estudiantes.html">Estudiantes</a>
+            <a href="#">Foro</a>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <aside class="sidebar">
+            <h3>Asignatura</h3>
+            <ul>
+                <li><a href="estudiantes.html">Estudiantes</a></li>
+                <li><a href="#">Foro</a></li>
+                <li><a href="#">Calificaciones</a></li>
+            </ul>
+        </aside>
+
+        <main class="content">
+
+            <div class="page-title">
+                <h2>Listado de estudiantes</h2>
+                <p>Gestión de alumnos matriculados en la asignatura Desarrollo Web</p>
+            </div>
+
+            <div class="table-container">
+                <table class="students-table">
+                    <thead>
+                        <tr>
+                            <th>Foto</th>
+                            <th>Nombre</th>
+                            <th>Apellidos</th>
+                            <th>Email</th>
+                            <th>Mensaje</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td><img src="https://randomuser.me/api/portraits/men/11.jpg"></td>
+                            <td>Juan</td>
+                            <td>Pérez</td>
+                            <td>juan.perez@uni.edu</td>
+                            <td>✉</td>
+                        </tr>
+
+                        <tr>
+                            <td><img src="https://randomuser.me/api/portraits/women/12.jpg"></td>
+                            <td>María</td>
+                            <td>López</td>
+                            <td>maria.lopez@uni.edu</td>
+                            <td>✉</td>
+                        </tr>
+
+                        <tr>
+                            <td><img src="https://randomuser.me/api/portraits/men/13.jpg"></td>
+                            <td>Carlos</td>
+                            <td>García</td>
+                            <td>carlos.garcia@uni.edu</td>
+                            <td>✉</td>
+                        </tr>
+
+                        <tr>
+                            <td><img src="https://randomuser.me/api/portraits/women/14.jpg"></td>
+                            <td>Ana</td>
+                            <td>Torres</td>
+                            <td>ana.torres@uni.edu</td>
+                            <td>✉</td>
+                        </tr>
+
+                        <tr>
+                            <td><img src="https://randomuser.me/api/portraits/men/15.jpg"></td>
+                            <td>Luis</td>
+                            <td>Martínez</td>
+                            <td>luis.martinez@uni.edu</td>
+                            <td>✉</td>
+                        </tr>
+
+                        <tr>
+                            <td><img src="https://randomuser.me/api/portraits/women/16.jpg"></td>
+                            <td>Sofía</td>
+                            <td>Ruiz</td>
+                            <td>sofia.ruiz@uni.edu</td>
+                            <td>✉</td>
+                        </tr>
+
+                        <tr>
+                            <td><img src="https://randomuser.me/api/portraits/men/17.jpg"></td>
+                            <td>Pedro</td>
+                            <td>Sánchez</td>
+                            <td>pedro.sanchez@uni.edu</td>
+                            <td>✉</td>
+                        </tr>
+
+                        <tr>
+                            <td><img src="https://randomuser.me/api/portraits/women/18.jpg"></td>
+                            <td>Lucía</td>
+                            <td>Gómez</td>
+                            <td>lucia.gomez@uni.edu</td>
+                            <td>✉</td>
+                        </tr>
+
+                        <tr>
+                            <td><img src="https://randomuser.me/api/portraits/men/19.jpg"></td>
+                            <td>David</td>
+                            <td>Fernández</td>
+                            <td>david.fernandez@uni.edu</td>
+                            <td>✉</td>
+                        </tr>
+
+                        <tr>
+                            <td><img src="https://randomuser.me/api/portraits/women/20.jpg"></td>
+                            <td>Elena</td>
+                            <td>Morales</td>
+                            <td>elena.morales@uni.edu</td>
+                            <td>✉</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </main>
+
+    </div>
+
+    <footer class="footer">
+        <p>
+            <a href="#">Universidad</a> |
+            <a href="#">Privacidad</a> |
+            <a href="#">© 2026 Campus Virtual</a>
+        </p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.querySelector('.sidebar').classList.toggle('active');
+            document.body.classList.toggle('menu-open');
+        }
+    </script>
+
+</body>
+
+</html>
